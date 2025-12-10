@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>親子であそぶ体育館あそび</title>
+  <style>
+    body {
+      font-family: "Yu Gothic", sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #fffaf0;
+      scroll-behavior: smooth;
+      color: #444;
+    }
+
+    header {
+      padding: 24px 16px 8px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 4px;
+      font-size: 24px;
+    }
+
+    .map-wrapper {
+      max-width: 800px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .map-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 16px 80px;
+    }
+
+    section {
+      margin-top: 56px;
+      padding: 24px 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .section-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .section-content img {
+      width: 260px;
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .section-text {
+      flex: 1;
+      min-width: 220px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>親子であそぶ体育館あそび</h1>
+  <p>体育館の絵をクリックすると下のあそび紹介へ移動します。</p>
+</header>
+
+<div class="map-wrapper">
+  <!-- gym.png（1024✕1024） -->
+  <img src="gym.png" usemap="#gymmap" alt="体育館マップ">
+
+  <map name="gymmap">
+    <!-- 左半分：バスケエリア -->
+    <area shape="rect" coords="0,0,512,1024" href="#basketball" alt="バスケットボール">
+
+    <!-- 右半分：バレーエリア -->
+    <area shape="rect" coords="512,0,1024,1024" href="#volleyball" alt="バレーボール">
+  </map>
+</div>
+
+<main>
+  <!-- バスケセクション -->
+  <section id="basketball">
+    <h2>🏀 親子でリングシュートあそび</h2>
+    <div class="section-content">
+      <img src="basketball.png" alt="親子でバスケットボール">
+      <div class="section-text">
+        <p>
+          親が腕で“リング”を作り、子どもがそこへボールを投げる遊びです。
+          本物のゴールがなくても楽しくバスケ気分が味わえます。
+        </p>
+        <ul>
+          <li>近い距離からゆっくり投げてOK</li>
+          <li>慣れたら少しずつ距離をのばす</li>
+          <li>柔らかいボールを使うと安全</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- バレーセクション -->
+  <section id="volleyball">
+    <h2>🎈 風船でゆっくりバレーボール</h2>
+    <div class="section-content">
+      <img src="volleyball.png" alt="親子で風船バレー">
+      <div class="section-text">
+        <p>
+          風船ならゆっくり落ちてくるので、小さい子でも続けやすいバレー遊びです。
+        </p>
+        <ul>
+          <li>風船を相手に返すシンプルルール</li>
+          <li>何回続けられるか挑戦してみよう</li>
+          <li>割れた風船はすぐ片づければ安全</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2025 親子体育館あそびガイド
+</footer>
+
+</body>
+</html>
